@@ -14,7 +14,7 @@ const {
   default: makeWASocket,
   useMultiFileAuthState,
   DisconnectReason,
-  fetchLatestBaileysVersion,
+  fetchLatestWaWebVersion,
   downloadMediaMessage
 } = require('@whiskeysockets/baileys');
 
@@ -179,7 +179,8 @@ async function getGroupSubject(jid) {
 async function startWhatsApp() {
   await restoreAuthFromDrive();
   const { state, saveCreds } = await useMultiFileAuthState(AUTH_DIR);
-  const { version } = await fetchLatestBaileysVersion().catch(() => ({ version: [2, 3000, 1015901307] }));
+  const { version } = await fetchLatestWaWebVersion({}).catch(() => ({ version: [2, 3000, 1020608496] }));
+  console.log('[WA-Bridge] Using WA Web version:', JSON.stringify(version));
 
   sock = makeWASocket({
     version,
