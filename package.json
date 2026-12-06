@@ -1,7 +1,7 @@
 {
   "name": "eduvia-whatsapp-cloud-bridge",
-  "version": "1.0.0",
-  "description": "Eduvia Studio 24/7 Unofficial WhatsApp Business Bridge (Baileys -> Cloudflare Brain + Drive Session Sync)",
+  "version": "1.1.0",
+  "description": "Eduvia Studio 24/7 WhatsApp Business + CEO Gmail + Drive Video Gemini Bridge",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
@@ -11,6 +11,9 @@
   },
   "dependencies": {
     "@whiskeysockets/baileys": "^6.7.16",
+    "imapflow": "^2.12.2",
+    "mailparser": "^3.15.2",
+    "nodemailer": "^10.6.3",
     "pino": "^9.6.0",
     "qrcode": "^1.5.4"
   }
